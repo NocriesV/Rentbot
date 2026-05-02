@@ -1,0 +1,1 @@
+worker: python3 bike_rental_bot.py
